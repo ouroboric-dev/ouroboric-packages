@@ -7,3 +7,9 @@ This repo holds a minimal package that identifies the Ouroboric project on PyPI.
 - Do not add dependencies. Do not add network access.
 - Only a human publishes releases. Never handle registry tokens.
 - Architecture: [docs/architecture.md](docs/architecture.md).
+
+## Standards
+
+This repo obeys these standards, merged from the top down. A lower one may add or tighten, never loosen.
+
+1. [Ouroboric](https://github.com/ouroboric-dev/ouroboric/blob/main/standards/README.md)
