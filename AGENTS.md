@@ -7,6 +7,8 @@ This repo holds a minimal package that identifies the Ouroboric project on PyPI.
 - Do not add dependencies. Do not add network access.
 - Only a human publishes releases. Never handle registry tokens.
 - Architecture: [docs/architecture.md](docs/architecture.md).
+- Tasks: work starts with a tracker item. The lifecycle is in the umbrella's `docs/2-engineering/task-tracker.md`;
+  file and claim items with the `write-task` skill, through `scripts/beads.sh`.
 
 ## Standards
 
